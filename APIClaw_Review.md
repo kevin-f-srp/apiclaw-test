@@ -230,3 +230,34 @@ APIClaw 更适合被理解为：
 - APIClaw 负责数据采集
 - 你自己负责过滤规则和分析口径
 - 在任何选品、定价、市场判断前做人审
+
+## 支撑材料
+
+以下文件已归档到 [tests](./tests) 目录，可作为本评估的验证材料：
+
+- 四份场景报告：
+  - [tests/report_scenario1.md](./tests/report_scenario1.md)
+  - [tests/report_scenario2.md](./tests/report_scenario2.md)
+  - [tests/report_scenario3.md](./tests/report_scenario3.md)
+  - [tests/report_scenario4.md](./tests/report_scenario4.md)
+  - [tests/report_scenario5.md](./tests/report_scenario5.md)
+- 平台问题与验证：
+  - [tests/bug_reports.md](./tests/bug_reports.md)
+  - [tests/report_bug2_verification.md](./tests/report_bug2_verification.md)
+- 抽样与结果数据：
+  - [tests/result_2_price_sorted.json](./tests/result_2_price_sorted.json)
+  - [tests/result_3_sales_sorted.json](./tests/result_3_sales_sorted.json)
+  - [tests/result_4_competitors.json](./tests/result_4_competitors.json)
+  - [tests/result_5a_realtime.json](./tests/result_5a_realtime.json)
+  - [tests/result_5b_realtime.json](./tests/result_5b_realtime.json)
+  - [tests/result_5c_realtime.json](./tests/result_5c_realtime.json)
+  - [tests/result_6a_earbuds_market.json](./tests/result_6a_earbuds_market.json)
+  - [tests/result_6b_earbuds_products.json](./tests/result_6b_earbuds_products.json)
+  - [tests/analysis_data.json](./tests/analysis_data.json)
+  - [tests/history_results.jsonl](./tests/history_results.jsonl)
+  - [tests/sampled_asins.jsonl](./tests/sampled_asins.jsonl)
+- 采集脚本与配置：
+  - [tests/collect_data.py](./tests/collect_data.py)
+  - [tests/collect_history.py](./tests/collect_history.py)
+  - [tests/skills-lock.json](./tests/skills-lock.json)
+  - [tests/progress.json](./tests/progress.json)
