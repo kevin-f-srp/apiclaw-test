@@ -1,0 +1,2069 @@
+{
+  "sampledAsins": [
+    {
+      "asin": "B0D7CKV1J8",
+      "category": "Electronics",
+      "brand": "UGREEN",
+      "price": 22.99,
+      "monthlySales": 2000,
+      "bsr": 6,
+      "listingDate": "2024-09-22",
+      "reason": "Electronics/\u70ed\u9500/\u65b0\u54c1(\u4e0a\u67b6<2\u5e74)"
+    },
+    {
+      "asin": "B0C792FQYB",
+      "category": "Electronics",
+      "brand": "JBL",
+      "price": 49.95,
+      "monthlySales": 1000,
+      "bsr": 9,
+      "listingDate": "2023-06-06",
+      "reason": "Electronics/\u4e2d\u8170\u90e8/\u4e2d\u671f(1-2\u5e74)"
+    },
+    {
+      "asin": "B09C5RG6KV",
+      "category": "Electronics",
+      "brand": "Anker",
+      "price": 29.99,
+      "monthlySales": 10000,
+      "bsr": 134,
+      "listingDate": "2021-08-09",
+      "reason": "Electronics/\u70ed\u9500/\u8001\u54c1(>2\u5e74)"
+    },
+    {
+      "asin": "B01M98NXOZ",
+      "category": "Electronics",
+      "brand": "Superer",
+      "price": 18.89,
+      "monthlySales": 50,
+      "bsr": 31646,
+      "listingDate": "2015-07-20",
+      "reason": "Electronics/\u957f\u5c3e/\u8001\u54c1(>2\u5e74)"
+    },
+    {
+      "asin": "B09LCJPZ1P",
+      "category": "Electronics",
+      "brand": "Anker",
+      "price": 12.99,
+      "monthlySales": 10000,
+      "bsr": 11,
+      "listingDate": "2024-08-22",
+      "reason": "Electronics/\u70ed\u9500/\u65b0\u54c1(<2\u5e74)"
+    },
+    {
+      "asin": "B016OP6N3M",
+      "category": "Home & Kitchen",
+      "brand": "Freshware",
+      "price": 13.99,
+      "monthlySales": 10000,
+      "bsr": 303,
+      "listingDate": "2015-09-20",
+      "reason": "Home&Kitchen/\u70ed\u9500/\u8001\u54c1(>2\u5e74)"
+    },
+    {
+      "asin": "B0D9B96TBX",
+      "category": "Home & Kitchen",
+      "brand": "Astercook",
+      "price": 19.99,
+      "monthlySales": 10000,
+      "bsr": 190,
+      "listingDate": "2024-08-22",
+      "reason": "Home&Kitchen/\u70ed\u9500/\u65b0\u54c1(<2\u5e74)"
+    },
+    {
+      "asin": "B0711QYPJD",
+      "category": "Home & Kitchen",
+      "brand": "Tovla",
+      "price": 9.95,
+      "monthlySales": 4000,
+      "bsr": 824,
+      "listingDate": "2017-05-15",
+      "reason": "Home&Kitchen/\u4e2d\u8170\u90e8/\u8001\u54c1(>2\u5e74)"
+    },
+    {
+      "asin": "B00J6CJBAI",
+      "category": "Home & Kitchen",
+      "brand": "Aller-Ease",
+      "price": 43.39,
+      "monthlySales": 50,
+      "bsr": 234448,
+      "listingDate": "2014-03-22",
+      "reason": "Home&Kitchen/\u957f\u5c3e/\u8001\u54c1(>2\u5e74)"
+    },
+    {
+      "asin": "B004U3Y8OM",
+      "category": "Health & Household",
+      "brand": "Nature Made",
+      "price": 12.49,
+      "monthlySales": 50000,
+      "bsr": 152,
+      "listingDate": "2011-03-25",
+      "reason": "Health/\u5934\u90e8\u70ed\u9500/\u8001\u54c1(>2\u5e74)"
+    },
+    {
+      "asin": "B09KCCVL9V",
+      "category": "Health & Household",
+      "brand": "Centrum",
+      "price": 19.12,
+      "monthlySales": 50000,
+      "bsr": 382,
+      "listingDate": "2021-10-26",
+      "reason": "Health/\u5934\u90e8\u70ed\u9500/\u4e2d\u671f(2-5\u5e74)"
+    },
+    {
+      "asin": "B074JLL5KS",
+      "category": "Health & Household",
+      "brand": "Garden of Life",
+      "price": 17.69,
+      "monthlySales": 10000,
+      "bsr": 1604,
+      "listingDate": "2017-08-14",
+      "reason": "Health/\u4e2d\u8170\u90e8/\u8001\u54c1(>2\u5e74)"
+    },
+    {
+      "asin": "B098GK8VCP",
+      "category": "Health & Household",
+      "brand": "Mommy's Bliss",
+      "price": 28.67,
+      "monthlySales": 50,
+      "bsr": 13379,
+      "listingDate": "2021-07-02",
+      "reason": "Health/\u957f\u5c3e/\u4e2d\u671f(2-5\u5e74)"
+    },
+    {
+      "asin": "B0B94T4H8B",
+      "category": "Health & Household",
+      "brand": "HEMPWAY",
+      "price": 29.99,
+      "monthlySales": 50,
+      "bsr": 226571,
+      "listingDate": "2022-08-09",
+      "reason": "Health/\u957f\u5c3e/\u4e2d\u671f(2-5\u5e74)"
+    },
+    {
+      "asin": "B01AVDVHTI",
+      "category": "Sports & Outdoors",
+      "brand": "Fit Simplify",
+      "price": 9.98,
+      "monthlySales": 20000,
+      "bsr": 8,
+      "listingDate": "2016-01-20",
+      "reason": "Sports/\u5934\u90e8\u70ed\u9500/\u8001\u54c1(>2\u5e74)"
+    },
+    {
+      "asin": "B0CGX2256B",
+      "category": "Sports & Outdoors",
+      "brand": "ROSAPOAR",
+      "price": 29.99,
+      "monthlySales": 10000,
+      "bsr": 282,
+      "listingDate": "2023-08-30",
+      "reason": "Sports/\u4e2d\u8170\u90e8/\u4e2d\u671f(1-2\u5e74)"
+    },
+    {
+      "asin": "B0C5M1YDKQ",
+      "category": "Sports & Outdoors",
+      "brand": "lianjindun",
+      "price": 11.99,
+      "monthlySales": 20000,
+      "bsr": 91,
+      "listingDate": "2023-05-18",
+      "reason": "Sports/\u70ed\u9500/\u4e2d\u671f(2-3\u5e74)"
+    },
+    {
+      "asin": "B000PUISXQ",
+      "category": "Sports & Outdoors",
+      "brand": "YogaAccessories",
+      "price": 29.99,
+      "monthlySales": 50,
+      "bsr": 33172,
+      "listingDate": "2007-09-18",
+      "reason": "Sports/\u957f\u5c3e/\u8001\u54c1(>2\u5e74)"
+    }
+  ],
+  "analysisResults": [
+    {
+      "asin": "B0D7CKV1J8",
+      "category": "Electronics",
+      "brand": "UGREEN",
+      "price": 22.99,
+      "monthlySales": 2000,
+      "bsr": 6,
+      "listingDate": "2024-09-22",
+      "reason": "Electronics/\u70ed\u9500/\u65b0\u54c1(\u4e0a\u67b6<2\u5e74)",
+      "dataPoints": 10,
+      "earliestDate": "2026-02-16",
+      "latestDate": "2026-03-29",
+      "coverageDays": 40,
+      "avgInterval": 4.5,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": true,
+      "hasBsrChange": true,
+      "hasSalesChange": false,
+      "uniquePrices": 2,
+      "uniqueBsrs": 5,
+      "uniqueSales": 1
+    },
+    {
+      "asin": "B0C792FQYB",
+      "category": "Electronics",
+      "brand": "JBL",
+      "price": 49.95,
+      "monthlySales": 1000,
+      "bsr": 9,
+      "listingDate": "2023-06-06",
+      "reason": "Electronics/\u4e2d\u8170\u90e8/\u4e2d\u671f(1-2\u5e74)",
+      "dataPoints": 3,
+      "earliestDate": "2026-02-08",
+      "latestDate": "2026-03-14",
+      "coverageDays": 33,
+      "avgInterval": 16.9,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": true,
+      "hasBsrChange": true,
+      "hasSalesChange": false,
+      "uniquePrices": 2,
+      "uniqueBsrs": 3,
+      "uniqueSales": 1
+    },
+    {
+      "asin": "B09C5RG6KV",
+      "category": "Electronics",
+      "brand": "Anker",
+      "price": 29.99,
+      "monthlySales": 10000,
+      "bsr": 134,
+      "listingDate": "2021-08-09",
+      "reason": "Electronics/\u70ed\u9500/\u8001\u54c1(>2\u5e74)",
+      "dataPoints": 12,
+      "earliestDate": "2026-02-16",
+      "latestDate": "2026-03-29",
+      "coverageDays": 41,
+      "avgInterval": 3.7,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": true,
+      "hasBsrChange": true,
+      "hasSalesChange": false,
+      "uniquePrices": 2,
+      "uniqueBsrs": 10,
+      "uniqueSales": 1
+    },
+    {
+      "asin": "B01M98NXOZ",
+      "category": "Electronics",
+      "brand": "Superer",
+      "price": 18.89,
+      "monthlySales": 50,
+      "bsr": 31646,
+      "listingDate": "2015-07-20",
+      "reason": "Electronics/\u957f\u5c3e/\u8001\u54c1(>2\u5e74)",
+      "dataPoints": 3,
+      "earliestDate": "2026-01-29",
+      "latestDate": "2026-03-04",
+      "coverageDays": 34,
+      "avgInterval": 17.2,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": true,
+      "hasBsrChange": true,
+      "hasSalesChange": false,
+      "uniquePrices": 2,
+      "uniqueBsrs": 3,
+      "uniqueSales": 1
+    },
+    {
+      "asin": "B09LCJPZ1P",
+      "category": "Electronics",
+      "brand": "Anker",
+      "price": 12.99,
+      "monthlySales": 10000,
+      "bsr": 11,
+      "listingDate": "2024-08-22",
+      "reason": "Electronics/\u70ed\u9500/\u65b0\u54c1(<2\u5e74)",
+      "dataPoints": 10,
+      "earliestDate": "2026-02-16",
+      "latestDate": "2026-03-29",
+      "coverageDays": 41,
+      "avgInterval": 4.6,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": true,
+      "hasBsrChange": true,
+      "hasSalesChange": false,
+      "uniquePrices": 2,
+      "uniqueBsrs": 7,
+      "uniqueSales": 1
+    },
+    {
+      "asin": "B016OP6N3M",
+      "category": "Home & Kitchen",
+      "brand": "Freshware",
+      "price": 13.99,
+      "monthlySales": 10000,
+      "bsr": 303,
+      "listingDate": "2015-09-20",
+      "reason": "Home&Kitchen/\u70ed\u9500/\u8001\u54c1(>2\u5e74)",
+      "dataPoints": 12,
+      "earliestDate": "2026-01-29",
+      "latestDate": "2026-03-29",
+      "coverageDays": 58,
+      "avgInterval": 5.3,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": true,
+      "hasBsrChange": true,
+      "hasSalesChange": false,
+      "uniquePrices": 2,
+      "uniqueBsrs": 10,
+      "uniqueSales": 1
+    },
+    {
+      "asin": "B0D9B96TBX",
+      "category": "Home & Kitchen",
+      "brand": "Astercook",
+      "price": 19.99,
+      "monthlySales": 10000,
+      "bsr": 190,
+      "listingDate": "2024-08-22",
+      "reason": "Home&Kitchen/\u70ed\u9500/\u65b0\u54c1(<2\u5e74)",
+      "dataPoints": 11,
+      "earliestDate": "2026-01-29",
+      "latestDate": "2026-03-29",
+      "coverageDays": 58,
+      "avgInterval": 5.9,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": true,
+      "hasBsrChange": true,
+      "hasSalesChange": true,
+      "uniquePrices": 2,
+      "uniqueBsrs": 9,
+      "uniqueSales": 2
+    },
+    {
+      "asin": "B0711QYPJD",
+      "category": "Home & Kitchen",
+      "brand": "Tovla",
+      "price": 9.95,
+      "monthlySales": 4000,
+      "bsr": 824,
+      "listingDate": "2017-05-15",
+      "reason": "Home&Kitchen/\u4e2d\u8170\u90e8/\u8001\u54c1(>2\u5e74)",
+      "dataPoints": 11,
+      "earliestDate": "2026-02-16",
+      "latestDate": "2026-03-29",
+      "coverageDays": 41,
+      "avgInterval": 4.1,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": false,
+      "hasBsrChange": true,
+      "hasSalesChange": false,
+      "uniquePrices": 1,
+      "uniqueBsrs": 9,
+      "uniqueSales": 1
+    },
+    {
+      "asin": "B00J6CJBAI",
+      "category": "Home & Kitchen",
+      "brand": "Aller-Ease",
+      "price": 43.39,
+      "monthlySales": 50,
+      "bsr": 234448,
+      "listingDate": "2014-03-22",
+      "reason": "Home&Kitchen/\u957f\u5c3e/\u8001\u54c1(>2\u5e74)",
+      "dataPoints": 2,
+      "earliestDate": "2026-02-15",
+      "latestDate": "2026-03-04",
+      "coverageDays": 16,
+      "avgInterval": 16.4,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": false,
+      "hasBsrChange": true,
+      "hasSalesChange": false,
+      "uniquePrices": 1,
+      "uniqueBsrs": 2,
+      "uniqueSales": 1
+    },
+    {
+      "asin": "B004U3Y8OM",
+      "category": "Health & Household",
+      "brand": "Nature Made",
+      "price": 12.49,
+      "monthlySales": 50000,
+      "bsr": 152,
+      "listingDate": "2011-03-25",
+      "reason": "Health/\u5934\u90e8\u70ed\u9500/\u8001\u54c1(>2\u5e74)",
+      "dataPoints": 10,
+      "earliestDate": "2026-02-16",
+      "latestDate": "2026-03-29",
+      "coverageDays": 40,
+      "avgInterval": 4.6,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": true,
+      "hasBsrChange": true,
+      "hasSalesChange": true,
+      "uniquePrices": 2,
+      "uniqueBsrs": 9,
+      "uniqueSales": 3
+    },
+    {
+      "asin": "B09KCCVL9V",
+      "category": "Health & Household",
+      "brand": "Centrum",
+      "price": 19.12,
+      "monthlySales": 50000,
+      "bsr": 382,
+      "listingDate": "2021-10-26",
+      "reason": "Health/\u5934\u90e8\u70ed\u9500/\u4e2d\u671f(2-5\u5e74)",
+      "dataPoints": 11,
+      "earliestDate": "2026-02-16",
+      "latestDate": "2026-03-29",
+      "coverageDays": 41,
+      "avgInterval": 4.1,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": true,
+      "hasBsrChange": true,
+      "hasSalesChange": true,
+      "uniquePrices": 2,
+      "uniqueBsrs": 8,
+      "uniqueSales": 2
+    },
+    {
+      "asin": "B074JLL5KS",
+      "category": "Health & Household",
+      "brand": "Garden of Life",
+      "price": 17.69,
+      "monthlySales": 10000,
+      "bsr": 1604,
+      "listingDate": "2017-08-14",
+      "reason": "Health/\u4e2d\u8170\u90e8/\u8001\u54c1(>2\u5e74)",
+      "dataPoints": 12,
+      "earliestDate": "2026-02-16",
+      "latestDate": "2026-03-29",
+      "coverageDays": 40,
+      "avgInterval": 3.7,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": true,
+      "hasBsrChange": true,
+      "hasSalesChange": false,
+      "uniquePrices": 6,
+      "uniqueBsrs": 11,
+      "uniqueSales": 1
+    },
+    {
+      "asin": "B098GK8VCP",
+      "category": "Health & Household",
+      "brand": "Mommy's Bliss",
+      "price": 28.67,
+      "monthlySales": 50,
+      "bsr": 13379,
+      "listingDate": "2021-07-02",
+      "reason": "Health/\u957f\u5c3e/\u4e2d\u671f(2-5\u5e74)",
+      "dataPoints": 1,
+      "earliestDate": "2026-03-26",
+      "latestDate": "2026-03-26",
+      "coverageDays": 0,
+      "avgInterval": null,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": false,
+      "hasBsrChange": false,
+      "hasSalesChange": false,
+      "uniquePrices": 1,
+      "uniqueBsrs": 1,
+      "uniqueSales": 1
+    },
+    {
+      "asin": "B0B94T4H8B",
+      "category": "Health & Household",
+      "brand": "HEMPWAY",
+      "price": 29.99,
+      "monthlySales": 50,
+      "bsr": 226571,
+      "listingDate": "2022-08-09",
+      "reason": "Health/\u957f\u5c3e/\u4e2d\u671f(2-5\u5e74)",
+      "dataPoints": 2,
+      "earliestDate": "2026-01-29",
+      "latestDate": "2026-03-25",
+      "coverageDays": 55,
+      "avgInterval": 55.4,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": false,
+      "hasBsrChange": true,
+      "hasSalesChange": false,
+      "uniquePrices": 1,
+      "uniqueBsrs": 2,
+      "uniqueSales": 1
+    },
+    {
+      "asin": "B01AVDVHTI",
+      "category": "Sports & Outdoors",
+      "brand": "Fit Simplify",
+      "price": 9.98,
+      "monthlySales": 20000,
+      "bsr": 8,
+      "listingDate": "2016-01-20",
+      "reason": "Sports/\u5934\u90e8\u70ed\u9500/\u8001\u54c1(>2\u5e74)",
+      "dataPoints": 10,
+      "earliestDate": "2026-02-20",
+      "latestDate": "2026-03-29",
+      "coverageDays": 36,
+      "avgInterval": 4.0,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": true,
+      "hasBsrChange": true,
+      "hasSalesChange": false,
+      "uniquePrices": 2,
+      "uniqueBsrs": 3,
+      "uniqueSales": 1
+    },
+    {
+      "asin": "B0CGX2256B",
+      "category": "Sports & Outdoors",
+      "brand": "ROSAPOAR",
+      "price": 29.99,
+      "monthlySales": 10000,
+      "bsr": 282,
+      "listingDate": "2023-08-30",
+      "reason": "Sports/\u4e2d\u8170\u90e8/\u4e2d\u671f(1-2\u5e74)",
+      "dataPoints": 12,
+      "earliestDate": "2026-02-16",
+      "latestDate": "2026-03-29",
+      "coverageDays": 40,
+      "avgInterval": 3.7,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": true,
+      "hasBsrChange": true,
+      "hasSalesChange": true,
+      "uniquePrices": 2,
+      "uniqueBsrs": 10,
+      "uniqueSales": 3
+    },
+    {
+      "asin": "B0C5M1YDKQ",
+      "category": "Sports & Outdoors",
+      "brand": "lianjindun",
+      "price": 11.99,
+      "monthlySales": 20000,
+      "bsr": 91,
+      "listingDate": "2023-05-18",
+      "reason": "Sports/\u70ed\u9500/\u4e2d\u671f(2-3\u5e74)",
+      "dataPoints": 10,
+      "earliestDate": "2026-02-20",
+      "latestDate": "2026-03-29",
+      "coverageDays": 36,
+      "avgInterval": 4.0,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": false,
+      "hasBsrChange": true,
+      "hasSalesChange": true,
+      "uniquePrices": 1,
+      "uniqueBsrs": 9,
+      "uniqueSales": 2
+    },
+    {
+      "asin": "B000PUISXQ",
+      "category": "Sports & Outdoors",
+      "brand": "YogaAccessories",
+      "price": 29.99,
+      "monthlySales": 50,
+      "bsr": 33172,
+      "listingDate": "2007-09-18",
+      "reason": "Sports/\u957f\u5c3e/\u8001\u54c1(>2\u5e74)",
+      "dataPoints": 3,
+      "earliestDate": "2026-01-29",
+      "latestDate": "2026-03-04",
+      "coverageDays": 33,
+      "avgInterval": 16.9,
+      "fields": [
+        "asin",
+        "price",
+        "bsrRank",
+        "subBsrRank",
+        "recentSales",
+        "updatedAt",
+        "createdAt"
+      ],
+      "hasPriceChange": false,
+      "hasBsrChange": true,
+      "hasSalesChange": false,
+      "uniquePrices": 1,
+      "uniqueBsrs": 3,
+      "uniqueSales": 1
+    }
+  ],
+  "rawHistoryByAsin": {
+    "B004U3Y8OM": [
+      {
+        "asin": "B004U3Y8OM",
+        "price": 12.49,
+        "bsrRank": null,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774757675",
+        "createdAt": "1774756028"
+      },
+      {
+        "asin": "B004U3Y8OM",
+        "price": 12.49,
+        "bsrRank": 152,
+        "subBsrRank": 2,
+        "recentSales": 50000,
+        "updatedAt": "1774416339",
+        "createdAt": "1774405557"
+      },
+      {
+        "asin": "B004U3Y8OM",
+        "price": 12.49,
+        "bsrRank": 138,
+        "subBsrRank": 2,
+        "recentSales": 50000,
+        "updatedAt": "1774395708",
+        "createdAt": "1774319251"
+      },
+      {
+        "asin": "B004U3Y8OM",
+        "price": 12.49,
+        "bsrRank": 142,
+        "subBsrRank": 2,
+        "recentSales": 50000,
+        "updatedAt": "1774299315",
+        "createdAt": "1774228532"
+      },
+      {
+        "asin": "B004U3Y8OM",
+        "price": 12.49,
+        "bsrRank": 143,
+        "subBsrRank": 2,
+        "recentSales": 50000,
+        "updatedAt": "1774240834",
+        "createdAt": "1774141846"
+      },
+      {
+        "asin": "B004U3Y8OM",
+        "price": 12.49,
+        "bsrRank": 122,
+        "subBsrRank": 2,
+        "recentSales": 50000,
+        "updatedAt": "1774139564",
+        "createdAt": "1774108374"
+      },
+      {
+        "asin": "B004U3Y8OM",
+        "price": 12.49,
+        "bsrRank": 111,
+        "subBsrRank": 4,
+        "recentSales": 50000,
+        "updatedAt": "1773662580",
+        "createdAt": "1773631559"
+      },
+      {
+        "asin": "B004U3Y8OM",
+        "price": 12.49,
+        "bsrRank": 113,
+        "subBsrRank": 3,
+        "recentSales": 60000,
+        "updatedAt": "1773014332",
+        "createdAt": "1773007837"
+      },
+      {
+        "asin": "B004U3Y8OM",
+        "price": 9.99,
+        "bsrRank": 118,
+        "subBsrRank": 3,
+        "recentSales": 70000,
+        "updatedAt": "1771645511",
+        "createdAt": "1771645511"
+      },
+      {
+        "asin": "B004U3Y8OM",
+        "price": 9.99,
+        "bsrRank": 120,
+        "subBsrRank": 3,
+        "recentSales": 70000,
+        "updatedAt": "1771214473",
+        "createdAt": "1771214473"
+      }
+    ],
+    "B00J6CJBAI": [
+      {
+        "asin": "B00J6CJBAI",
+        "price": 43.39,
+        "bsrRank": 234448,
+        "subBsrRank": 142,
+        "recentSales": 50,
+        "updatedAt": "1772606107",
+        "createdAt": "1772606107"
+      },
+      {
+        "asin": "B00J6CJBAI",
+        "price": 43.39,
+        "bsrRank": 261191,
+        "subBsrRank": 161,
+        "recentSales": null,
+        "updatedAt": "1771193448",
+        "createdAt": "1771193448"
+      }
+    ],
+    "B016OP6N3M": [
+      {
+        "asin": "B016OP6N3M",
+        "price": 11.89,
+        "bsrRank": null,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774758990",
+        "createdAt": "1774755455"
+      },
+      {
+        "asin": "B016OP6N3M",
+        "price": 13.99,
+        "bsrRank": 303,
+        "subBsrRank": 3,
+        "recentSales": 10000,
+        "updatedAt": "1774414523",
+        "createdAt": "1774402087"
+      },
+      {
+        "asin": "B016OP6N3M",
+        "price": 13.99,
+        "bsrRank": 239,
+        "subBsrRank": 4,
+        "recentSales": 10000,
+        "updatedAt": "1774396438",
+        "createdAt": "1774323888"
+      },
+      {
+        "asin": "B016OP6N3M",
+        "price": 13.99,
+        "bsrRank": 197,
+        "subBsrRank": 3,
+        "recentSales": 10000,
+        "updatedAt": "1774298390",
+        "createdAt": "1774227763"
+      },
+      {
+        "asin": "B016OP6N3M",
+        "price": 13.99,
+        "bsrRank": 220,
+        "subBsrRank": 3,
+        "recentSales": 10000,
+        "updatedAt": "1774215106",
+        "createdAt": "1774147067"
+      },
+      {
+        "asin": "B016OP6N3M",
+        "price": 13.99,
+        "bsrRank": 97,
+        "subBsrRank": 1,
+        "recentSales": 10000,
+        "updatedAt": "1774137216",
+        "createdAt": "1774126838"
+      },
+      {
+        "asin": "B016OP6N3M",
+        "price": 13.99,
+        "bsrRank": 121,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1773669580",
+        "createdAt": "1773630366"
+      },
+      {
+        "asin": "B016OP6N3M",
+        "price": 13.99,
+        "bsrRank": 112,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1773023110",
+        "createdAt": "1773023110"
+      },
+      {
+        "asin": "B016OP6N3M",
+        "price": 13.99,
+        "bsrRank": 114,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1773009007",
+        "createdAt": "1773006315"
+      },
+      {
+        "asin": "B016OP6N3M",
+        "price": 13.99,
+        "bsrRank": 115,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1771628890",
+        "createdAt": "1771625012"
+      },
+      {
+        "asin": "B016OP6N3M",
+        "price": 13.99,
+        "bsrRank": 169,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1771159169",
+        "createdAt": "1771159169"
+      },
+      {
+        "asin": "B016OP6N3M",
+        "price": null,
+        "bsrRank": 112,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1769691676",
+        "createdAt": "1769691676"
+      }
+    ],
+    "B01M98NXOZ": [
+      {
+        "asin": "B01M98NXOZ",
+        "price": 18.89,
+        "bsrRank": 31646,
+        "subBsrRank": 1257,
+        "recentSales": 50,
+        "updatedAt": "1772656109",
+        "createdAt": "1772656109"
+      },
+      {
+        "asin": "B01M98NXOZ",
+        "price": 23.99,
+        "bsrRank": 35106,
+        "subBsrRank": 1400,
+        "recentSales": 50,
+        "updatedAt": "1771190338",
+        "createdAt": "1771190338"
+      },
+      {
+        "asin": "B01M98NXOZ",
+        "price": null,
+        "bsrRank": 22343,
+        "subBsrRank": 917,
+        "recentSales": 50,
+        "updatedAt": "1769689029",
+        "createdAt": "1769689029"
+      }
+    ],
+    "B0711QYPJD": [
+      {
+        "asin": "B0711QYPJD",
+        "price": 9.95,
+        "bsrRank": null,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774757850",
+        "createdAt": "1774755451"
+      },
+      {
+        "asin": "B0711QYPJD",
+        "price": 9.95,
+        "bsrRank": 824,
+        "subBsrRank": 1,
+        "recentSales": 4000,
+        "updatedAt": "1774414568",
+        "createdAt": "1774406523"
+      },
+      {
+        "asin": "B0711QYPJD",
+        "price": 9.95,
+        "bsrRank": 823,
+        "subBsrRank": 1,
+        "recentSales": 4000,
+        "updatedAt": "1774395734",
+        "createdAt": "1774319168"
+      },
+      {
+        "asin": "B0711QYPJD",
+        "price": 9.95,
+        "bsrRank": 760,
+        "subBsrRank": 1,
+        "recentSales": 4000,
+        "updatedAt": "1774303750",
+        "createdAt": "1774227990"
+      },
+      {
+        "asin": "B0711QYPJD",
+        "price": 9.95,
+        "bsrRank": 774,
+        "subBsrRank": 1,
+        "recentSales": 4000,
+        "updatedAt": "1774241073",
+        "createdAt": "1774142214"
+      },
+      {
+        "asin": "B0711QYPJD",
+        "price": 9.95,
+        "bsrRank": 729,
+        "subBsrRank": 1,
+        "recentSales": 4000,
+        "updatedAt": "1774131705",
+        "createdAt": "1774124081"
+      },
+      {
+        "asin": "B0711QYPJD",
+        "price": 9.95,
+        "bsrRank": 824,
+        "subBsrRank": 1,
+        "recentSales": 4000,
+        "updatedAt": "1773661208",
+        "createdAt": "1773630487"
+      },
+      {
+        "asin": "B0711QYPJD",
+        "price": 9.95,
+        "bsrRank": 879,
+        "subBsrRank": 1,
+        "recentSales": 4000,
+        "updatedAt": "1773097863",
+        "createdAt": "1773097863"
+      },
+      {
+        "asin": "B0711QYPJD",
+        "price": 9.95,
+        "bsrRank": 787,
+        "subBsrRank": 1,
+        "recentSales": 4000,
+        "updatedAt": "1773007790",
+        "createdAt": "1773007790"
+      },
+      {
+        "asin": "B0711QYPJD",
+        "price": 9.95,
+        "bsrRank": 816,
+        "subBsrRank": 1,
+        "recentSales": 4000,
+        "updatedAt": "1771632300",
+        "createdAt": "1771632300"
+      },
+      {
+        "asin": "B0711QYPJD",
+        "price": 9.95,
+        "bsrRank": 836,
+        "subBsrRank": 1,
+        "recentSales": 4000,
+        "updatedAt": "1771201817",
+        "createdAt": "1771201817"
+      }
+    ],
+    "B09C5RG6KV": [
+      {
+        "asin": "B09C5RG6KV",
+        "price": 29.99,
+        "bsrRank": null,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774757842",
+        "createdAt": "1774755370"
+      },
+      {
+        "asin": "B09C5RG6KV",
+        "price": 29.99,
+        "bsrRank": 134,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1774417418",
+        "createdAt": "1774399576"
+      },
+      {
+        "asin": "B09C5RG6KV",
+        "price": 29.99,
+        "bsrRank": 132,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1774394704",
+        "createdAt": "1774321792"
+      },
+      {
+        "asin": "B09C5RG6KV",
+        "price": 29.99,
+        "bsrRank": 137,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1774299180",
+        "createdAt": "1774227694"
+      },
+      {
+        "asin": "B09C5RG6KV",
+        "price": 29.99,
+        "bsrRank": 146,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1774219219",
+        "createdAt": "1774147007"
+      },
+      {
+        "asin": "B09C5RG6KV",
+        "price": 29.99,
+        "bsrRank": 128,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1774138375",
+        "createdAt": "1774107685"
+      },
+      {
+        "asin": "B09C5RG6KV",
+        "price": 29.99,
+        "bsrRank": 122,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1773660429",
+        "createdAt": "1773630312"
+      },
+      {
+        "asin": "B09C5RG6KV",
+        "price": 29.99,
+        "bsrRank": 100,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1773112035",
+        "createdAt": "1773112035"
+      },
+      {
+        "asin": "B09C5RG6KV",
+        "price": 29.99,
+        "bsrRank": 100,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1773095606",
+        "createdAt": "1773095606"
+      },
+      {
+        "asin": "B09C5RG6KV",
+        "price": 29.99,
+        "bsrRank": 90,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1773013969",
+        "createdAt": "1773005885"
+      },
+      {
+        "asin": "B09C5RG6KV",
+        "price": 25.99,
+        "bsrRank": 66,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1771646775",
+        "createdAt": "1771625704"
+      },
+      {
+        "asin": "B09C5RG6KV",
+        "price": 29.99,
+        "bsrRank": 140,
+        "subBsrRank": 3,
+        "recentSales": 10000,
+        "updatedAt": "1771203310",
+        "createdAt": "1771203310"
+      }
+    ],
+    "B09LCJPZ1P": [
+      {
+        "asin": "B09LCJPZ1P",
+        "price": 12.99,
+        "bsrRank": null,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774756451",
+        "createdAt": "1774755351"
+      },
+      {
+        "asin": "B09LCJPZ1P",
+        "price": 12.99,
+        "bsrRank": 11,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774417280",
+        "createdAt": "1774404563"
+      },
+      {
+        "asin": "B09LCJPZ1P",
+        "price": 12.99,
+        "bsrRank": 10,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774394704",
+        "createdAt": "1774317910"
+      },
+      {
+        "asin": "B09LCJPZ1P",
+        "price": 12.99,
+        "bsrRank": 10,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774307431",
+        "createdAt": "1774227538"
+      },
+      {
+        "asin": "B09LCJPZ1P",
+        "price": 12.99,
+        "bsrRank": 11,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774218684",
+        "createdAt": "1774149521"
+      },
+      {
+        "asin": "B09LCJPZ1P",
+        "price": 12.99,
+        "bsrRank": 9,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774134477",
+        "createdAt": "1774124118"
+      },
+      {
+        "asin": "B09LCJPZ1P",
+        "price": 12.99,
+        "bsrRank": 7,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1773665547",
+        "createdAt": "1773634196"
+      },
+      {
+        "asin": "B09LCJPZ1P",
+        "price": 12.99,
+        "bsrRank": 8,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1773017737",
+        "createdAt": "1773017737"
+      },
+      {
+        "asin": "B09LCJPZ1P",
+        "price": 12.99,
+        "bsrRank": 106,
+        "subBsrRank": 28,
+        "recentSales": 10000,
+        "updatedAt": "1771633339",
+        "createdAt": "1771625152"
+      },
+      {
+        "asin": "B09LCJPZ1P",
+        "price": 9.99,
+        "bsrRank": 4,
+        "subBsrRank": null,
+        "recentSales": 10000,
+        "updatedAt": "1771207445",
+        "createdAt": "1771207445"
+      }
+    ],
+    "B0C792FQYB": [
+      {
+        "asin": "B0C792FQYB",
+        "price": 49.95,
+        "bsrRank": 9,
+        "subBsrRank": 4,
+        "recentSales": 1000,
+        "updatedAt": "1773461169",
+        "createdAt": "1773461169"
+      },
+      {
+        "asin": "B0C792FQYB",
+        "price": 54.95,
+        "bsrRank": 59,
+        "subBsrRank": 10,
+        "recentSales": 1000,
+        "updatedAt": "1772003092",
+        "createdAt": "1772003092"
+      },
+      {
+        "asin": "B0C792FQYB",
+        "price": 49.95,
+        "bsrRank": 42,
+        "subBsrRank": 8,
+        "recentSales": 1000,
+        "updatedAt": "1770535161",
+        "createdAt": "1770535161"
+      }
+    ],
+    "B0D7CKV1J8": [
+      {
+        "asin": "B0D7CKV1J8",
+        "price": 21.98,
+        "bsrRank": null,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774757233",
+        "createdAt": "1774755337"
+      },
+      {
+        "asin": "B0D7CKV1J8",
+        "price": 22.99,
+        "bsrRank": 6,
+        "subBsrRank": null,
+        "recentSales": 2000,
+        "updatedAt": "1774417787",
+        "createdAt": "1774399839"
+      },
+      {
+        "asin": "B0D7CKV1J8",
+        "price": 22.99,
+        "bsrRank": 6,
+        "subBsrRank": null,
+        "recentSales": 2000,
+        "updatedAt": "1774395609",
+        "createdAt": "1774321557"
+      },
+      {
+        "asin": "B0D7CKV1J8",
+        "price": 22.99,
+        "bsrRank": 5,
+        "subBsrRank": null,
+        "recentSales": 2000,
+        "updatedAt": "1774301244",
+        "createdAt": "1774229604"
+      },
+      {
+        "asin": "B0D7CKV1J8",
+        "price": 22.99,
+        "bsrRank": 6,
+        "subBsrRank": null,
+        "recentSales": 2000,
+        "updatedAt": "1774212319",
+        "createdAt": "1774140769"
+      },
+      {
+        "asin": "B0D7CKV1J8",
+        "price": 22.99,
+        "bsrRank": 7,
+        "subBsrRank": null,
+        "recentSales": 2000,
+        "updatedAt": "1774132120",
+        "createdAt": "1774132120"
+      },
+      {
+        "asin": "B0D7CKV1J8",
+        "price": 22.99,
+        "bsrRank": 7,
+        "subBsrRank": null,
+        "recentSales": 2000,
+        "updatedAt": "1773665363",
+        "createdAt": "1773634197"
+      },
+      {
+        "asin": "B0D7CKV1J8",
+        "price": 22.99,
+        "bsrRank": 219,
+        "subBsrRank": 2,
+        "recentSales": 2000,
+        "updatedAt": "1773012241",
+        "createdAt": "1773012241"
+      },
+      {
+        "asin": "B0D7CKV1J8",
+        "price": 22.99,
+        "bsrRank": 222,
+        "subBsrRank": 3,
+        "recentSales": 2000,
+        "updatedAt": "1771631467",
+        "createdAt": "1771631467"
+      },
+      {
+        "asin": "B0D7CKV1J8",
+        "price": 22.99,
+        "bsrRank": 222,
+        "subBsrRank": 2,
+        "recentSales": 2000,
+        "updatedAt": "1771237231",
+        "createdAt": "1771237231"
+      }
+    ],
+    "B0D9B96TBX": [
+      {
+        "asin": "B0D9B96TBX",
+        "price": 17.97,
+        "bsrRank": null,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774758578",
+        "createdAt": "1774755996"
+      },
+      {
+        "asin": "B0D9B96TBX",
+        "price": 19.99,
+        "bsrRank": 190,
+        "subBsrRank": 1,
+        "recentSales": 10000,
+        "updatedAt": "1774414569",
+        "createdAt": "1774401401"
+      },
+      {
+        "asin": "B0D9B96TBX",
+        "price": 19.99,
+        "bsrRank": 170,
+        "subBsrRank": 1,
+        "recentSales": 10000,
+        "updatedAt": "1774395772",
+        "createdAt": "1774319253"
+      },
+      {
+        "asin": "B0D9B96TBX",
+        "price": 19.99,
+        "bsrRank": 149,
+        "subBsrRank": 1,
+        "recentSales": 10000,
+        "updatedAt": "1774308215",
+        "createdAt": "1774228498"
+      },
+      {
+        "asin": "B0D9B96TBX",
+        "price": 19.99,
+        "bsrRank": 154,
+        "subBsrRank": 1,
+        "recentSales": 10000,
+        "updatedAt": "1774214883",
+        "createdAt": "1774148166"
+      },
+      {
+        "asin": "B0D9B96TBX",
+        "price": 19.99,
+        "bsrRank": 141,
+        "subBsrRank": 1,
+        "recentSales": 10000,
+        "updatedAt": "1774137528",
+        "createdAt": "1774121386"
+      },
+      {
+        "asin": "B0D9B96TBX",
+        "price": 19.99,
+        "bsrRank": 131,
+        "subBsrRank": 1,
+        "recentSales": 10000,
+        "updatedAt": "1773669920",
+        "createdAt": "1773631687"
+      },
+      {
+        "asin": "B0D9B96TBX",
+        "price": 19.99,
+        "bsrRank": 154,
+        "subBsrRank": 1,
+        "recentSales": 10000,
+        "updatedAt": "1773097948",
+        "createdAt": "1773023197"
+      },
+      {
+        "asin": "B0D9B96TBX",
+        "price": 19.99,
+        "bsrRank": 121,
+        "subBsrRank": 1,
+        "recentSales": 10000,
+        "updatedAt": "1773008243",
+        "createdAt": "1773008243"
+      },
+      {
+        "asin": "B0D9B96TBX",
+        "price": 19.99,
+        "bsrRank": 136,
+        "subBsrRank": 1,
+        "recentSales": 10000,
+        "updatedAt": "1771647264",
+        "createdAt": "1771624931"
+      },
+      {
+        "asin": "B0D9B96TBX",
+        "price": 19.99,
+        "bsrRank": 130,
+        "subBsrRank": 1,
+        "recentSales": 20000,
+        "updatedAt": "1769688330",
+        "createdAt": "1769688330"
+      }
+    ],
+    "B000PUISXQ": [
+      {
+        "asin": "B000PUISXQ",
+        "price": 29.99,
+        "bsrRank": 33172,
+        "subBsrRank": 135,
+        "recentSales": 50,
+        "updatedAt": "1772605825",
+        "createdAt": "1772605825"
+      },
+      {
+        "asin": "B000PUISXQ",
+        "price": 29.99,
+        "bsrRank": 39194,
+        "subBsrRank": 154,
+        "recentSales": 50,
+        "updatedAt": "1771189533",
+        "createdAt": "1771189402"
+      },
+      {
+        "asin": "B000PUISXQ",
+        "price": 29.99,
+        "bsrRank": 29330,
+        "subBsrRank": 131,
+        "recentSales": 50,
+        "updatedAt": "1769688478",
+        "createdAt": "1769688478"
+      }
+    ],
+    "B01AVDVHTI": [
+      {
+        "asin": "B01AVDVHTI",
+        "price": 8.48,
+        "bsrRank": null,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774757158",
+        "createdAt": "1774755272"
+      },
+      {
+        "asin": "B01AVDVHTI",
+        "price": 9.98,
+        "bsrRank": 8,
+        "subBsrRank": 1,
+        "recentSales": 20000,
+        "updatedAt": "1774415083",
+        "createdAt": "1774396927"
+      },
+      {
+        "asin": "B01AVDVHTI",
+        "price": 9.98,
+        "bsrRank": 7,
+        "subBsrRank": 1,
+        "recentSales": 20000,
+        "updatedAt": "1774395568",
+        "createdAt": "1774317830"
+      },
+      {
+        "asin": "B01AVDVHTI",
+        "price": 9.98,
+        "bsrRank": 7,
+        "subBsrRank": 1,
+        "recentSales": 20000,
+        "updatedAt": "1774300049",
+        "createdAt": "1774227454"
+      },
+      {
+        "asin": "B01AVDVHTI",
+        "price": 9.98,
+        "bsrRank": 7,
+        "subBsrRank": 1,
+        "recentSales": 20000,
+        "updatedAt": "1774237715",
+        "createdAt": "1774146904"
+      },
+      {
+        "asin": "B01AVDVHTI",
+        "price": 9.98,
+        "bsrRank": 6,
+        "subBsrRank": 1,
+        "recentSales": 20000,
+        "updatedAt": "1774132533",
+        "createdAt": "1774121717"
+      },
+      {
+        "asin": "B01AVDVHTI",
+        "price": 9.98,
+        "bsrRank": 7,
+        "subBsrRank": 1,
+        "recentSales": 20000,
+        "updatedAt": "1773695067",
+        "createdAt": "1773630366"
+      },
+      {
+        "asin": "B01AVDVHTI",
+        "price": 9.98,
+        "bsrRank": 6,
+        "subBsrRank": 1,
+        "recentSales": 20000,
+        "updatedAt": "1773111923",
+        "createdAt": "1773107503"
+      },
+      {
+        "asin": "B01AVDVHTI",
+        "price": 9.98,
+        "bsrRank": 6,
+        "subBsrRank": 1,
+        "recentSales": 20000,
+        "updatedAt": "1773056692",
+        "createdAt": "1773056692"
+      },
+      {
+        "asin": "B01AVDVHTI",
+        "price": 9.98,
+        "bsrRank": 6,
+        "subBsrRank": 1,
+        "recentSales": 20000,
+        "updatedAt": "1771631700",
+        "createdAt": "1771621161"
+      }
+    ],
+    "B074JLL5KS": [
+      {
+        "asin": "B074JLL5KS",
+        "price": 12.24,
+        "bsrRank": null,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774755915",
+        "createdAt": "1774755660"
+      },
+      {
+        "asin": "B074JLL5KS",
+        "price": 17.69,
+        "bsrRank": 1604,
+        "subBsrRank": 7,
+        "recentSales": 10000,
+        "updatedAt": "1774418747",
+        "createdAt": "1774400553"
+      },
+      {
+        "asin": "B074JLL5KS",
+        "price": 17.69,
+        "bsrRank": 1696,
+        "subBsrRank": 8,
+        "recentSales": 10000,
+        "updatedAt": "1774395345",
+        "createdAt": "1774318358"
+      },
+      {
+        "asin": "B074JLL5KS",
+        "price": 18.79,
+        "bsrRank": 1731,
+        "subBsrRank": 7,
+        "recentSales": 10000,
+        "updatedAt": "1774302737",
+        "createdAt": "1774227929"
+      },
+      {
+        "asin": "B074JLL5KS",
+        "price": 17.69,
+        "bsrRank": 1750,
+        "subBsrRank": 7,
+        "recentSales": 10000,
+        "updatedAt": "1774213693",
+        "createdAt": "1774147257"
+      },
+      {
+        "asin": "B074JLL5KS",
+        "price": 18.79,
+        "bsrRank": 1548,
+        "subBsrRank": 6,
+        "recentSales": 10000,
+        "updatedAt": "1774135247",
+        "createdAt": "1774121743"
+      },
+      {
+        "asin": "B074JLL5KS",
+        "price": 16.0,
+        "bsrRank": 1637,
+        "subBsrRank": 7,
+        "recentSales": 10000,
+        "updatedAt": "1773667836",
+        "createdAt": "1773630618"
+      },
+      {
+        "asin": "B074JLL5KS",
+        "price": 14.99,
+        "bsrRank": 1505,
+        "subBsrRank": 7,
+        "recentSales": 10000,
+        "updatedAt": "1773020594",
+        "createdAt": "1773020594"
+      },
+      {
+        "asin": "B074JLL5KS",
+        "price": 14.99,
+        "bsrRank": 1504,
+        "subBsrRank": 7,
+        "recentSales": 10000,
+        "updatedAt": "1773007818",
+        "createdAt": "1773006843"
+      },
+      {
+        "asin": "B074JLL5KS",
+        "price": 16.99,
+        "bsrRank": 1612,
+        "subBsrRank": 6,
+        "recentSales": 10000,
+        "updatedAt": "1771636506",
+        "createdAt": "1771636506"
+      },
+      {
+        "asin": "B074JLL5KS",
+        "price": 16.99,
+        "bsrRank": 1611,
+        "subBsrRank": 6,
+        "recentSales": 10000,
+        "updatedAt": "1771625611",
+        "createdAt": "1771625274"
+      },
+      {
+        "asin": "B074JLL5KS",
+        "price": 17.69,
+        "bsrRank": 1980,
+        "subBsrRank": 8,
+        "recentSales": 10000,
+        "updatedAt": "1771235899",
+        "createdAt": "1771235899"
+      }
+    ],
+    "B098GK8VCP": [
+      {
+        "asin": "B098GK8VCP",
+        "price": 28.67,
+        "bsrRank": 13379,
+        "subBsrRank": 153,
+        "recentSales": 50,
+        "updatedAt": "1774537557",
+        "createdAt": "1774537557"
+      }
+    ],
+    "B09KCCVL9V": [
+      {
+        "asin": "B09KCCVL9V",
+        "price": 19.12,
+        "bsrRank": null,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774757891",
+        "createdAt": "1774755922"
+      },
+      {
+        "asin": "B09KCCVL9V",
+        "price": 19.12,
+        "bsrRank": 382,
+        "subBsrRank": 6,
+        "recentSales": 50000,
+        "updatedAt": "1774419148",
+        "createdAt": "1774401059"
+      },
+      {
+        "asin": "B09KCCVL9V",
+        "price": 19.12,
+        "bsrRank": 344,
+        "subBsrRank": 5,
+        "recentSales": 50000,
+        "updatedAt": "1774395427",
+        "createdAt": "1774319199"
+      },
+      {
+        "asin": "B09KCCVL9V",
+        "price": 19.12,
+        "bsrRank": 360,
+        "subBsrRank": 5,
+        "recentSales": 50000,
+        "updatedAt": "1774302865",
+        "createdAt": "1774241540"
+      },
+      {
+        "asin": "B09KCCVL9V",
+        "price": 19.12,
+        "bsrRank": 359,
+        "subBsrRank": 5,
+        "recentSales": 50000,
+        "updatedAt": "1774226926",
+        "createdAt": "1774148046"
+      },
+      {
+        "asin": "B09KCCVL9V",
+        "price": 19.12,
+        "bsrRank": 382,
+        "subBsrRank": 5,
+        "recentSales": 50000,
+        "updatedAt": "1774135827",
+        "createdAt": "1774120714"
+      },
+      {
+        "asin": "B09KCCVL9V",
+        "price": 19.12,
+        "bsrRank": 357,
+        "subBsrRank": 5,
+        "recentSales": 40000,
+        "updatedAt": "1773020998",
+        "createdAt": "1773020998"
+      },
+      {
+        "asin": "B09KCCVL9V",
+        "price": 19.12,
+        "bsrRank": 357,
+        "subBsrRank": 5,
+        "recentSales": 40000,
+        "updatedAt": "1773007877",
+        "createdAt": "1773007877"
+      },
+      {
+        "asin": "B09KCCVL9V",
+        "price": 19.12,
+        "bsrRank": 404,
+        "subBsrRank": 6,
+        "recentSales": 40000,
+        "updatedAt": "1771634016",
+        "createdAt": "1771624892"
+      },
+      {
+        "asin": "B09KCCVL9V",
+        "price": 19.12,
+        "bsrRank": 405,
+        "subBsrRank": 6,
+        "recentSales": 40000,
+        "updatedAt": "1771633498",
+        "createdAt": "1771633498"
+      },
+      {
+        "asin": "B09KCCVL9V",
+        "price": 19.29,
+        "bsrRank": 442,
+        "subBsrRank": 7,
+        "recentSales": 40000,
+        "updatedAt": "1771204049",
+        "createdAt": "1771204049"
+      }
+    ],
+    "B0B94T4H8B": [
+      {
+        "asin": "B0B94T4H8B",
+        "price": 29.99,
+        "bsrRank": 226571,
+        "subBsrRank": 260,
+        "recentSales": 50,
+        "updatedAt": "1774467965",
+        "createdAt": "1774467965"
+      },
+      {
+        "asin": "B0B94T4H8B",
+        "price": 29.99,
+        "bsrRank": 191011,
+        "subBsrRank": 235,
+        "recentSales": null,
+        "updatedAt": "1769679310",
+        "createdAt": "1769678975"
+      }
+    ],
+    "B0C5M1YDKQ": [
+      {
+        "asin": "B0C5M1YDKQ",
+        "price": 11.99,
+        "bsrRank": null,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774757034",
+        "createdAt": "1774755414"
+      },
+      {
+        "asin": "B0C5M1YDKQ",
+        "price": 11.99,
+        "bsrRank": 91,
+        "subBsrRank": 3,
+        "recentSales": 20000,
+        "updatedAt": "1774417393",
+        "createdAt": "1774397240"
+      },
+      {
+        "asin": "B0C5M1YDKQ",
+        "price": 11.99,
+        "bsrRank": 89,
+        "subBsrRank": 3,
+        "recentSales": 20000,
+        "updatedAt": "1774395589",
+        "createdAt": "1774318221"
+      },
+      {
+        "asin": "B0C5M1YDKQ",
+        "price": 11.99,
+        "bsrRank": 79,
+        "subBsrRank": 2,
+        "recentSales": 20000,
+        "updatedAt": "1774309632",
+        "createdAt": "1774227436"
+      },
+      {
+        "asin": "B0C5M1YDKQ",
+        "price": 11.99,
+        "bsrRank": 83,
+        "subBsrRank": 2,
+        "recentSales": 20000,
+        "updatedAt": "1774216275",
+        "createdAt": "1774139981"
+      },
+      {
+        "asin": "B0C5M1YDKQ",
+        "price": 11.99,
+        "bsrRank": 64,
+        "subBsrRank": 2,
+        "recentSales": 20000,
+        "updatedAt": "1774139592",
+        "createdAt": "1774115280"
+      },
+      {
+        "asin": "B0C5M1YDKQ",
+        "price": 11.99,
+        "bsrRank": 58,
+        "subBsrRank": 4,
+        "recentSales": 20000,
+        "updatedAt": "1773666223",
+        "createdAt": "1773630477"
+      },
+      {
+        "asin": "B0C5M1YDKQ",
+        "price": 11.99,
+        "bsrRank": 23,
+        "subBsrRank": 2,
+        "recentSales": 10000,
+        "updatedAt": "1773114049",
+        "createdAt": "1773114049"
+      },
+      {
+        "asin": "B0C5M1YDKQ",
+        "price": 11.99,
+        "bsrRank": 54,
+        "subBsrRank": 3,
+        "recentSales": 20000,
+        "updatedAt": "1771648058",
+        "createdAt": "1771632857"
+      },
+      {
+        "asin": "B0C5M1YDKQ",
+        "price": 11.99,
+        "bsrRank": 55,
+        "subBsrRank": 3,
+        "recentSales": 20000,
+        "updatedAt": "1771647481",
+        "createdAt": "1771621144"
+      }
+    ],
+    "B0CGX2256B": [
+      {
+        "asin": "B0CGX2256B",
+        "price": 24.98,
+        "bsrRank": null,
+        "subBsrRank": null,
+        "recentSales": null,
+        "updatedAt": "1774757772",
+        "createdAt": "1774755384"
+      },
+      {
+        "asin": "B0CGX2256B",
+        "price": 29.99,
+        "bsrRank": 282,
+        "subBsrRank": 15,
+        "recentSales": 10000,
+        "updatedAt": "1774415302",
+        "createdAt": "1774397207"
+      },
+      {
+        "asin": "B0CGX2256B",
+        "price": 29.99,
+        "bsrRank": 306,
+        "subBsrRank": 15,
+        "recentSales": 10000,
+        "updatedAt": "1774395575",
+        "createdAt": "1774318421"
+      },
+      {
+        "asin": "B0CGX2256B",
+        "price": 29.99,
+        "bsrRank": 257,
+        "subBsrRank": 14,
+        "recentSales": 10000,
+        "updatedAt": "1774307653",
+        "createdAt": "1774227937"
+      },
+      {
+        "asin": "B0CGX2256B",
+        "price": 29.99,
+        "bsrRank": 286,
+        "subBsrRank": 14,
+        "recentSales": 10000,
+        "updatedAt": "1774217578",
+        "createdAt": "1774140715"
+      },
+      {
+        "asin": "B0CGX2256B",
+        "price": 29.99,
+        "bsrRank": 191,
+        "subBsrRank": 13,
+        "recentSales": 10000,
+        "updatedAt": "1774132801",
+        "createdAt": "1774120773"
+      },
+      {
+        "asin": "B0CGX2256B",
+        "price": 29.99,
+        "bsrRank": 86,
+        "subBsrRank": 6,
+        "recentSales": 10000,
+        "updatedAt": "1773664398",
+        "createdAt": "1773630453"
+      },
+      {
+        "asin": "B0CGX2256B",
+        "price": 24.98,
+        "bsrRank": 70,
+        "subBsrRank": 4,
+        "recentSales": 10000,
+        "updatedAt": "1773112795",
+        "createdAt": "1773112795"
+      },
+      {
+        "asin": "B0CGX2256B",
+        "price": 24.98,
+        "bsrRank": 71,
+        "subBsrRank": 4,
+        "recentSales": 10000,
+        "updatedAt": "1773096054",
+        "createdAt": "1773096054"
+      },
+      {
+        "asin": "B0CGX2256B",
+        "price": 24.98,
+        "bsrRank": 100,
+        "subBsrRank": 7,
+        "recentSales": 8000,
+        "updatedAt": "1771645836",
+        "createdAt": "1771625191"
+      },
+      {
+        "asin": "B0CGX2256B",
+        "price": 24.98,
+        "bsrRank": 100,
+        "subBsrRank": 7,
+        "recentSales": 8000,
+        "updatedAt": "1771634447",
+        "createdAt": "1771634447"
+      },
+      {
+        "asin": "B0CGX2256B",
+        "price": 24.98,
+        "bsrRank": 134,
+        "subBsrRank": 10,
+        "recentSales": 7000,
+        "updatedAt": "1771217551",
+        "createdAt": "1771217551"
+      }
+    ]
+  }
+}

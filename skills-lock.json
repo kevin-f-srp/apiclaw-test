@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "Amazon Product Research & Seller Analytics": {
+      "source": "SerendipityOneInc/Amazon-analysis-skill",
+      "sourceType": "github",
+      "computedHash": "36019ce4b9bcea9c8d9c144b6d04b1677c18fe083124a9ffff8dbc831379cd37"
+    }
+  }
+}

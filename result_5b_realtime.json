@@ -1,0 +1,706 @@
+{
+  "success": true,
+  "data": {
+    "asin": "B08WWX5GTZ",
+    "title": "Lichamp LED Camping Lantern, 4 Pack Battery Powered Flashlight for Power Outages, Portable Collapsible Hanging Light Essential for Home, Outdoor, Emergency Lamp Survival Kit Gear for Hurricane, Gray Dark Gray",
+    "brandName": "Lichamp",
+    "rating": 4.7,
+    "ratingCount": 10164,
+    "imageUrl": "https://m.media-amazon.com/images/I/61KqAf03ITL._AC_SL1500_.jpg",
+    "images": [
+      "https://m.media-amazon.com/images/I/61KqAf03ITL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71U+uJCdZPL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71rXicmiTsL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71ckY0eIIjL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61x8TA86h-S._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61gy0gqc9ZL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/614bAGG1IcL._AC_SL1500_.jpg"
+    ],
+    "categoryPath": [
+      "Tools & Home Improvement",
+      "Lighting & Ceiling Fans",
+      "Outdoor Lighting",
+      "Lanterns"
+    ],
+    "features": [
+      "ULTRA BRIGHT & SAFE: Designed with 30 energy-efficient LED for 360 degree lighting (97 sq.ft coverage), the latest COB technology features 350 lumens, emits softer and brighter light than other LED lantern; Use 3 AA batteries (not included), is safe to touch the fixture with low temperature",
+      "RELIABLE CONSTRUCTION: Made of military-grade and water-resistant plastic, the durable, portable and lightweight build allows you to hang or carry it to anywhere, hard enough to resist external shock",
+      "COMPACT & COLLAPSIBLE: Features foldaway handles for easy suspension and portability, collapsible to store when not in use; Pull up the handles to turn it on or control the brightness, no switches required",
+      "PERFECT GIFT: Ideal gift for children, family or friend, survival kits for Hiking, Camping Trips, Emergencies, Backpacking, Fishing, Storms, Shop; Emergency kits for Car, Home, Outages, Attic, Garage, Backyard, etc.",
+      "ENHANCED ERGONOMICS: Precision-engineered handle and lantern case designed for ergonomic perfection, ensuring a visually striking product that is not only comfortable to hold but also effortless to carry"
+    ],
+    "description": "",
+    "specifications": {
+      "Light Source Type": "Light Emitting Diode (LED)",
+      "Brand": "Lichamp",
+      "Color": "Dark Gray",
+      "Power Source": "Battery Powered",
+      "Material": "Plastic",
+      "Battery Description": "Powered by 3 AA batteries",
+      "Mounting Type": "Tabletop Mount",
+      "Water Resistance Level": "Water Resistant",
+      "Battery Life": "30 Hours",
+      "Light Source Special Features": "COB Technology, 360 Degree Lighting, Softer and Brighter Light",
+      "Number of Batteries": "3 AA batteries required.",
+      "Voltage": "120 Volts",
+      "Wattage": "5 watts",
+      "Number of Light Sources": "3",
+      "Item Dimensions L x W x H": "3.38\"L x 3.38\"W x 9.56\"H",
+      "Item Weight": "1.09 Kilograms",
+      "Brand Name": "Lichamp",
+      "Model Number": "B4GH",
+      "Manufacturer": "Lichamp",
+      "Item Type Name": "outdoor-lanterns",
+      "Included Components": "4 Pack Camping Lanterns",
+      "Unit Count": "4.0 Count",
+      "Best Sellers Rank": "#455 in Tools & Home Improvement (See Top 100 in Tools & Home Improvement)#1 inOutdoor Lanterns",
+      "ASIN": "B08WWX5GTZ",
+      "Customer Reviews": "4.74.7 out of 5 stars(10,164)4.7 out of 5 stars",
+      "Material Type": "Plastic",
+      "Finish Types": "Unfinished"
+    },
+    "parentAsin": "B0DWMQLWS4",
+    "variants": [
+      {
+        "asin": "B0CLNZWPJ2",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Pink"
+          }
+        ]
+      },
+      {
+        "asin": "B08T9XK8DF",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Green"
+          }
+        ]
+      },
+      {
+        "asin": "B0F23LDTHT",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "White (Glow-in-the-Dark), Silver, Rose Gold, Gray"
+          }
+        ]
+      },
+      {
+        "asin": "B0F23G1HLF",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Gold"
+          }
+        ]
+      },
+      {
+        "asin": "B08WWX5GTZ",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Dark Gray"
+          }
+        ]
+      },
+      {
+        "asin": "B0872D1T3Z",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Yellow"
+          }
+        ]
+      },
+      {
+        "asin": "B08T9X46JH",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Black"
+          }
+        ]
+      },
+      {
+        "asin": "B0F23D33ZH",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Silver"
+          }
+        ]
+      },
+      {
+        "asin": "B0F23HCQTS",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Blue, White (Glow-in-the-Dark), Red, Colored (Red+White+Blue)"
+          }
+        ]
+      },
+      {
+        "asin": "B0F23FB86J",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Blue"
+          }
+        ]
+      },
+      {
+        "asin": "B0F23JDKMS",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Burgundy"
+          }
+        ]
+      },
+      {
+        "asin": "B0F23H6M3L",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Red"
+          }
+        ]
+      },
+      {
+        "asin": "B0F23H2YQS",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Pink, Light Pink, Yellow, Green"
+          }
+        ]
+      },
+      {
+        "asin": "B09DGQWXKP",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Red+White+Blue"
+          }
+        ]
+      },
+      {
+        "asin": "B0F23JK18X",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "Silver, Gold, Rose Gold, Burgundy"
+          }
+        ]
+      },
+      {
+        "asin": "B0F23D9CW2",
+        "dimensions": [
+          {
+            "name": "color_name",
+            "value": "White (Glow-in-the-Dark)"
+          }
+        ]
+      }
+    ],
+    "listingDate": null,
+    "ratingBreakdown": {
+      "five_star": {
+        "percentage": 83,
+        "count": 8436
+      },
+      "four_star": {
+        "percentage": 12,
+        "count": 1219
+      },
+      "three_star": {
+        "percentage": 3,
+        "count": 304
+      },
+      "two_star": {
+        "percentage": 1,
+        "count": 101
+      },
+      "one_star": {
+        "percentage": 1,
+        "count": 101
+      }
+    },
+    "topReviews": [
+      {
+        "id": "R38N6N6UQL34U6",
+        "title": "Bright Enough to Light a Room, Simple Enough Anyone Can Use",
+        "body": "The media could not be loaded.\n                \n            \n                \n            \n            \n        \n    \n    \n\n\n\n\n\n\n\n\n  \n  \n    We seem to lose power at the worst possible times - almost always after the sun goes down - so having reliable lighting on hand is a must. These lanterns have turned out to be one of those “buy once, keep forever” items.They’re incredibly simple to use. Just pop them open and they turn on instantly, throwing off enough light to easily illuminate an entire room. The 360-degree light makes a big difference compared to flashlights that only point one direction. During outages, one lantern per room works perfectly - and with a 4-pack, that covers most of the house without scrambling.They’re lightweight, portable, and easy to move around. The grey color says “these have a purpose.” We’ve also used them outside while working in the dark, and they’re bright enough to be genuinely useful, not just “emergency dim.” Battery life has been solid so far, and I like that they run on standard AA batteries - no special chargers or cables to worry about.The collapsible design makes storage easy, and the handles are handy for carrying or hanging if needed. Overall, they feel well-made, reliable, and practical - exactly what you want in an emergency light.If you deal with power outages, storms, or just want dependable lighting around the house or garage, these are a no-brainer. Simple, effective, and worth keeping on hand.\n  \nRead more",
+        "link": "/gp/customer-reviews/R38N6N6UQL34U6?ASIN=",
+        "rating": 5,
+        "date": {
+          "raw": "January 28, 2026",
+          "utc": "2026-01-28T00:00:00Z"
+        },
+        "profile": {
+          "name": "ScottScott",
+          "link": "/gp/profile/amzn1.account.AEG34ITUJ3GGD5EKLQBTJGAVMMXA",
+          "id": "AEG34ITUJ3GGD5EKLQBTJGAVMMXA"
+        },
+        "vine_program": false,
+        "verified_purchase": true,
+        "helpful_votes": 29,
+        "review_country": "United States",
+        "is_global_review": false,
+        "attributes": [
+          {
+            "name": "Color",
+            "value": "Dark Gray"
+          }
+        ],
+        "images": null
+      },
+      {
+        "id": "R3C9CFZ9UL7A6N",
+        "title": "Great Product",
+        "body": "These are lightweight, very bright and only require 3 AA batteries. Very well made and small, easy to carry or store. Very satisfied. Perfect fore emergency lighting during power outages\n  \nRead more",
+        "link": "/gp/customer-reviews/R3C9CFZ9UL7A6N?ASIN=",
+        "rating": 5,
+        "date": {
+          "raw": "February 7, 2026",
+          "utc": "2026-02-07T00:00:00Z"
+        },
+        "profile": {
+          "name": "Earl R. MacBlane",
+          "link": "/gp/profile/amzn1.account.AHGOQW5CCUVFAE5K2MSS5ST3OFGQ",
+          "id": "AHGOQW5CCUVFAE5K2MSS5ST3OFGQ"
+        },
+        "vine_program": false,
+        "verified_purchase": true,
+        "helpful_votes": 10,
+        "review_country": "United States",
+        "is_global_review": false,
+        "attributes": [
+          {
+            "name": "Color",
+            "value": "Dark Gray"
+          }
+        ],
+        "images": null
+      },
+      {
+        "id": "R3S8N2MQ5OHGPS",
+        "title": "Great for power outages!",
+        "body": "These are super compact and light, easy to handle or hang. You can adjust how much light you want by lifting the cylinder- gives off a great amount for such a tiny, easy to store lantern. Got these for my entire family- Girl Scouts taught me to always be prepared!! Theu did come in very handy during our last 2 major snowstorms!\n  \nRead more",
+        "link": "/gp/customer-reviews/R3S8N2MQ5OHGPS?ASIN=",
+        "rating": 5,
+        "date": {
+          "raw": "March 3, 2026",
+          "utc": "2026-03-03T00:00:00Z"
+        },
+        "profile": {
+          "name": "Robin Barry",
+          "link": "/gp/profile/amzn1.account.AHMLE2LUZ4RVUVAZMLH4BZG7SD3A",
+          "id": "AHMLE2LUZ4RVUVAZMLH4BZG7SD3A"
+        },
+        "vine_program": false,
+        "verified_purchase": true,
+        "helpful_votes": 2,
+        "review_country": "United States",
+        "is_global_review": false,
+        "attributes": [
+          {
+            "name": "Color",
+            "value": "Dark Gray"
+          }
+        ],
+        "images": null
+      },
+      {
+        "id": "R17I3R7N6NUEEV",
+        "title": "Small but mighty",
+        "body": "Small but packs a punch with brightness. They work great and will be sweet for camping season! Only downside is side is they are a tad small.\n  \nRead more",
+        "link": "/gp/customer-reviews/R17I3R7N6NUEEV?ASIN=",
+        "rating": 4,
+        "date": {
+          "raw": "March 24, 2026",
+          "utc": "2026-03-24T00:00:00Z"
+        },
+        "profile": {
+          "name": "Kennedy Wint",
+          "link": "/gp/profile/amzn1.account.AGMYWB66PFSDGSFCV462BNFIML3A",
+          "id": "AGMYWB66PFSDGSFCV462BNFIML3A"
+        },
+        "vine_program": false,
+        "verified_purchase": true,
+        "helpful_votes": null,
+        "review_country": "United States",
+        "is_global_review": false,
+        "attributes": [
+          {
+            "name": "Color",
+            "value": "Dark Gray"
+          }
+        ],
+        "images": null
+      },
+      {
+        "id": "RYTV9Z6VIX5CX",
+        "title": "Small But Mighty",
+        "body": "My area too often loses power without warning. I got these for that reason and a recent outage proved their worth. I'd put one in the living room, one in the kitchen, another in the bathroom and one in the bedroom. They lit up my home. It was great. I was able to read my book easily. They are well worth the money. Small but mighty.\n  \nRead more",
+        "link": "/gp/customer-reviews/RYTV9Z6VIX5CX?ASIN=",
+        "rating": 5,
+        "date": {
+          "raw": "March 10, 2026",
+          "utc": "2026-03-10T00:00:00Z"
+        },
+        "profile": {
+          "name": "Josie Fair",
+          "link": "/gp/profile/amzn1.account.AFTTUHOJEAF43U3SMYHRBBNIZTLQ",
+          "id": "AFTTUHOJEAF43U3SMYHRBBNIZTLQ"
+        },
+        "vine_program": false,
+        "verified_purchase": true,
+        "helpful_votes": null,
+        "review_country": "United States",
+        "is_global_review": false,
+        "attributes": [
+          {
+            "name": "Color",
+            "value": "Silver, Gold, Rose Gold, Burgundy"
+          }
+        ],
+        "images": null
+      },
+      {
+        "id": "R3BJZVLMEFA5FK",
+        "title": "Bright & reliable light",
+        "body": "Vibrant & bright when you need it most. Canister fits nicely in tucked away cabinet or on shelf ready for use. Sturdy handle pulls. Sealed battery cover on bottom. Plastic canister makes lantern light and easy to carry or hang. 360 light direction lights up whole room with one lantern. 3AA batteries required.\n  \nRead more",
+        "link": "/gp/customer-reviews/R3BJZVLMEFA5FK?ASIN=",
+        "rating": 5,
+        "date": {
+          "raw": "March 21, 2026",
+          "utc": "2026-03-21T00:00:00Z"
+        },
+        "profile": {
+          "name": "Frugal mom",
+          "link": "/gp/profile/amzn1.account.AEEA5T7BIQXGK7Q7JVMYDOTOHHQQ",
+          "id": "AEEA5T7BIQXGK7Q7JVMYDOTOHHQQ"
+        },
+        "vine_program": false,
+        "verified_purchase": true,
+        "helpful_votes": null,
+        "review_country": "United States",
+        "is_global_review": false,
+        "attributes": [
+          {
+            "name": "Color",
+            "value": "Dark Gray"
+          }
+        ],
+        "images": null
+      },
+      {
+        "id": "R38JKQ5KYDI454",
+        "title": "Excellent Product!",
+        "body": "The media could not be loaded.\n                \n            \n                \n            \n            \n        \n    \n    \n\n\n\n\n\n\n\n\n  \n  \n    Excellent Product!  People...get this product!  I was totally shocked at how very well put together this product is.  Even more surprised at the volume of light coverage it provides.  I was like \"no waaaaay\"! LolI took one of the lanterns from room to room.  One lantern, literally lit up my entire bathroom, laundry room and closets.  I was totally shocked!It's very easy to use and is extremely useful. It's made out of quality hard plastic. The color is nice. The weight is perfect.  It takes 3 AA batteries. And the battery life depends on your usage. It's the type of product that you'll only want to use it when you need it, or for a quick use. It's very easy to use.  The opening and closure mechanism is precision.I ordered the 4 pack in gray, and they're nice looking. I'm placing another order in a different color. This is definitely a keeper. Most definitely a keeper!\n  \nRead more",
+        "link": "/gp/customer-reviews/R38JKQ5KYDI454?ASIN=",
+        "rating": 5,
+        "date": {
+          "raw": "January 19, 2026",
+          "utc": "2026-01-19T00:00:00Z"
+        },
+        "profile": {
+          "name": "DeCarlo Turner",
+          "link": "/gp/profile/amzn1.account.AHEEWQBRUYE7AWA4F33PRZMKU4CQ",
+          "id": "AHEEWQBRUYE7AWA4F33PRZMKU4CQ"
+        },
+        "vine_program": false,
+        "verified_purchase": true,
+        "helpful_votes": 33,
+        "review_country": "United States",
+        "is_global_review": false,
+        "attributes": [
+          {
+            "name": "Color",
+            "value": "Dark Gray"
+          }
+        ],
+        "images": null
+      },
+      {
+        "id": "RCFKZQ99KTHFO",
+        "title": "Great battery light",
+        "body": "These are so cool!! Bought when temps were plummeting and forecast was for ice storm and possible power outages. Great price and they give off a lot of light. Love the handles which makes them easy to carry if needed.\n  \nRead more",
+        "link": "/gp/customer-reviews/RCFKZQ99KTHFO?ASIN=",
+        "rating": 5,
+        "date": {
+          "raw": "February 26, 2026",
+          "utc": "2026-02-26T00:00:00Z"
+        },
+        "profile": {
+          "name": "SpiderSuz",
+          "link": "/gp/profile/amzn1.account.AGC35A2P7SXU7MJUTNKRPYKZFYAA",
+          "id": "AGC35A2P7SXU7MJUTNKRPYKZFYAA"
+        },
+        "vine_program": false,
+        "verified_purchase": true,
+        "helpful_votes": null,
+        "review_country": "United States",
+        "is_global_review": false,
+        "attributes": [
+          {
+            "name": "Color",
+            "value": "Black"
+          }
+        ],
+        "images": null
+      },
+      {
+        "id": "R3N050W76XIE8M",
+        "title": "Excellent",
+        "body": "These are excellent for emergencies. When the lights go out I have backup. And very bright\n  \nRead more",
+        "link": "/gp/customer-reviews/R3N050W76XIE8M?ASIN=",
+        "rating": 5,
+        "date": {
+          "raw": "December 29, 2022",
+          "utc": "2022-12-29T00:00:00Z"
+        },
+        "profile": {
+          "name": "Angel Lynes",
+          "link": "",
+          "id": ""
+        },
+        "vine_program": false,
+        "verified_purchase": true,
+        "helpful_votes": null,
+        "review_country": "Canada",
+        "is_global_review": true,
+        "attributes": [
+          {
+            "name": "Color",
+            "value": "Yellow"
+          }
+        ],
+        "images": null
+      },
+      {
+        "id": "R1TBKLCD6TTAX5",
+        "title": "Better than expected",
+        "body": "These seem very durable and are very bright. Haven't used them yet but seem great .\n  \nRead more",
+        "link": "/gp/customer-reviews/R1TBKLCD6TTAX5?ASIN=",
+        "rating": 5,
+        "date": {
+          "raw": "March 8, 2021",
+          "utc": "2021-03-08T00:00:00Z"
+        },
+        "profile": {
+          "name": "Eliza B.",
+          "link": "",
+          "id": ""
+        },
+        "vine_program": false,
+        "verified_purchase": true,
+        "helpful_votes": null,
+        "review_country": "Canada",
+        "is_global_review": true,
+        "attributes": [
+          {
+            "name": "Color",
+            "value": "Yellow"
+          }
+        ],
+        "images": null
+      },
+      {
+        "id": "R1CWWAVK3ZTSAQ",
+        "title": "Nicely made.",
+        "body": "Seems to be solid. Hope will stay that\n  \nRead more",
+        "link": "/gp/customer-reviews/R1CWWAVK3ZTSAQ?ASIN=",
+        "rating": 5,
+        "date": {
+          "raw": "February 21, 2021",
+          "utc": "2021-02-21T00:00:00Z"
+        },
+        "profile": {
+          "name": "Gabriel",
+          "link": "",
+          "id": ""
+        },
+        "vine_program": false,
+        "verified_purchase": true,
+        "helpful_votes": null,
+        "review_country": "Canada",
+        "is_global_review": true,
+        "attributes": [
+          {
+            "name": "Color",
+            "value": "Yellow"
+          }
+        ],
+        "images": null
+      },
+      {
+        "id": "R1INKBE582LZMD",
+        "title": "great purchase",
+        "body": "very bright light. perfect for camping\n  \nRead more",
+        "link": "/gp/customer-reviews/R1INKBE582LZMD?ASIN=",
+        "rating": 4,
+        "date": {
+          "raw": "July 2, 2025",
+          "utc": "2025-07-02T00:00:00Z"
+        },
+        "profile": {
+          "name": "stephencarr",
+          "link": "",
+          "id": ""
+        },
+        "vine_program": false,
+        "verified_purchase": true,
+        "helpful_votes": null,
+        "review_country": "Canada",
+        "is_global_review": true,
+        "attributes": [
+          {
+            "name": "Color",
+            "value": "Yellow"
+          }
+        ],
+        "images": null
+      },
+      {
+        "id": "RHWAH2SFZTFEP",
+        "title": "Worth it",
+        "body": "Good quality and very bright for the price\n  \nRead more",
+        "link": "/gp/customer-reviews/RHWAH2SFZTFEP?ASIN=",
+        "rating": 4,
+        "date": {
+          "raw": "July 17, 2021",
+          "utc": "2021-07-17T00:00:00Z"
+        },
+        "profile": {
+          "name": "Anne Lore",
+          "link": "",
+          "id": ""
+        },
+        "vine_program": false,
+        "verified_purchase": true,
+        "helpful_votes": null,
+        "review_country": "Canada",
+        "is_global_review": true,
+        "attributes": [
+          {
+            "name": "Color",
+            "value": "Yellow"
+          }
+        ],
+        "images": null
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Light Source Type",
+        "value": "Light Emitting Diode (LED)"
+      },
+      {
+        "name": "Brand",
+        "value": "Lichamp"
+      },
+      {
+        "name": "Color",
+        "value": "Dark Gray"
+      },
+      {
+        "name": "Power Source",
+        "value": "Battery Powered"
+      },
+      {
+        "name": "Material",
+        "value": "Plastic"
+      }
+    ],
+    "bestsellersRank": [
+      {
+        "category": "Tools & Home Improvement",
+        "rank": 455,
+        "link": "/gp/bestsellers/hi/ref=pd_zg_ts_hi"
+      },
+      {
+        "category": "Outdoor Lanterns",
+        "rank": 1,
+        "link": "/gp/bestsellers/hi/21571981011/ref=pd_zg_hrsr_hi"
+      }
+    ],
+    "link": "https://www.amazon.com/dp/B08WWX5GTZ",
+    "dimensions": "3.38\"L x 3.38\"W x 9.56\"H",
+    "weight": "1.09 kilograms",
+    "isBundle": false,
+    "isUsed": false,
+    "buyboxWinner": {
+      "offerId": "A2XME1H7U96JBD",
+      "isPrime": false,
+      "isPrimeExclusiveDeal": true,
+      "availability": {
+        "type": "in_stock",
+        "raw": "In Stock",
+        "dispatchDays": 0,
+        "quantityAvailable": null,
+        "quantitySold": null,
+        "outOfStockAt": null
+      },
+      "fulfillment": {
+        "type": "3p",
+        "isSoldByAmazon": false,
+        "isFulfilledByAmazon": false,
+        "isFulfilledByThirdParty": true,
+        "isSoldByThirdParty": true,
+        "thirdPartySeller": {
+          "name": "",
+          "link": "/sp?seller=A2XME1H7U96JBD"
+        },
+        "shipsFrom": "Amazon",
+        "soldBy": "Lichamp",
+        "returnsPolicy": "30-day refund / replacement",
+        "giftOptions": false,
+        "payment": [
+          "Secure transaction"
+        ]
+      },
+      "price": {
+        "symbol": "$",
+        "currency": "USD",
+        "value": 24.99,
+        "raw": "$24.99"
+      },
+      "rrp": {
+        "symbol": "$",
+        "currency": "USD",
+        "value": 29.99,
+        "raw": "$29.99"
+      },
+      "newOffersCount": null,
+      "usedOffersCount": null,
+      "mixedOffersCount": 0
+    }
+  },
+  "error": null,
+  "meta": {
+    "requestId": "req_bfb53557463a4269",
+    "timestamp": "2026-03-30T04:02:45.707742Z",
+    "total": null,
+    "page": null,
+    "pageSize": null,
+    "totalPages": null,
+    "creditsRemaining": 18495,
+    "creditsConsumed": 1
+  },
+  "_query": {
+    "endpoint": "realtime/product",
+    "params": {
+      "asin": "B08WWX5GTZ",
+      "marketplace": "US"
+    }
+  },
+  "_credits": {
+    "consumed": null,
+    "remaining": null
+  }
+}
